@@ -1,3 +1,6 @@
+let correctPassword = "aydin18";
+
+
 console.log("Bizim hikayemiz başladı ❤️");
 
 
@@ -149,3 +152,28 @@ setInterval(updateTimer,1000);
 
 
 updateTimer();
+
+
+
+
+
+function checkPassword(){
+
+    let password =
+    document.getElementById("password").value;
+
+
+    if(password === correctPassword){
+
+        document.getElementById("login").style.display="none";
+
+    }
+
+    else{
+
+        document.getElementById("error").innerHTML =
+        "Yanlış şifre ❤️";
+
+    }
+
+}
